@@ -19,9 +19,12 @@ pip install pytest
 ## 채점하기
 
 ```bash
-pytest tests/test_ex01.py -v     # 레슨 1 문제만
-pytest                           # 전부
+py -m pytest tests/test_ex01.py -v     # 레슨 1 문제만
+py -m pytest                           # 전부
 ```
+
+> Windows 에서는 `python` 대신 `py` 를 쓴다. (`python` 은 Microsoft Store 바로가기가 가로챔)
+> VS Code 왼쪽 **Testing** 탭(플라스크 아이콘)에서 ▶ 눌러도 된다.
 
 초록색 `PASSED` 가 뜨면 정답, 빨간색 `FAILED` 면 아래 메시지를 읽어보기.
 
